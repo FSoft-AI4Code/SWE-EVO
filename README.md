@@ -302,6 +302,6 @@ MIT License - See [LICENSE](./LICENSE) for details.
 
 <p align="center">
   <a href="https://github.com/FSoft-AI4Code/SWE-EVO">GitHub</a> •
-  <a href="https://arxiv.org/abs/XXXX.XXXXX">Paper</a> •
+  <a href="https://arxiv.org/abs/2512.18470">Paper</a> •
   <a href="https://github.com/FSoft-AI4Code/SWE-EVO/issues">Issues</a>
 </p>
